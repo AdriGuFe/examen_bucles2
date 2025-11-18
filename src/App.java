@@ -19,7 +19,7 @@ public class App {
     }
 
     public static void main(String[] args) throws Exception {
-
+        System.out.println("Pintando el número 5:");
         int num = 5;
         boolean superior = true; // Barra superior
         boolean superiorDerecha = true; // Barra superior derecha
