@@ -1,5 +1,5 @@
+import java.time.LocalTime;
 public class App {
-
     public static void DibujarHorizontal(int num) {
         for (int i = 0; i <= num; i++) {
             if (i == 0 || i == num)
